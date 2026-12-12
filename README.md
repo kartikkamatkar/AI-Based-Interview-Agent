@@ -52,7 +52,7 @@ python application.py
 
 ## Environment Variables
 
-Use local env files for secrets (already ignored by git):.
+Use local env files for secrets (already ignored by git):
 
 - `backend/.env.local`
 - `frontend/.env.local`
