@@ -14,12 +14,12 @@ End-to-end interview preparation platform with:
 - `PROJECT_RUN_AND_API_GUIDE.md` → detailed run/API reference
 
 ## Prerequisites
-
+ok
 - **Node.js** 18+
 - **Java** 21 (JDK)
-- **Maven** 3.9+
+- **Maven** 3.9+,
 - **PostgreSQL** running locally
-- **Python** 3.10+ (for `cv_checker`,optional)
+- **Python** 3.10 add add+ (for `cv_checker`,optional)
 
 ## Quick Start
 
